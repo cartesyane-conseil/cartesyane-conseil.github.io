@@ -22,7 +22,8 @@ $menu = @(
   @("formation", "formation-enseignement.html", "Formation"),
   @("references", "references.html", "Références"),
   @("consultant", "consultant.html", "Le consultant"),
-  @("ensemble", "travailler-ensemble.html", "Travailler ensemble")
+  @("ensemble", "travailler-ensemble.html", "Travailler ensemble"),
+  @("articles", "articles.html", "Articles")
 )
 
 # Espaces insécables de la typographie française, hors balises et hors scripts

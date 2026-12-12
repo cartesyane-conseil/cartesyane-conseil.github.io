@@ -75,7 +75,7 @@ li::marker { color: var(--canard); }
 #menu .nav-contact a:hover { color: #fff; }
 #menu .nav-contact a::before { display: none; }
 
-@media (min-width: 1040px) {
+@media (min-width: 1180px) {
   .menu-bouton { display: none; }
   #menu, #menu.ouvert { display: block; position: static; box-shadow: none; border: 0; background: none; }
   #menu ul { display: flex; align-items: center; gap: .15rem; padding: 0; }
@@ -228,3 +228,18 @@ section { padding: clamp(3rem, 8vw, 5.5rem) 0; }
 .cas dd ul { margin: 0; padding-left: 1.1em; }
 .cas dd li { margin: .15em 0; }
 .expertise .faits h3 + ul { margin-bottom: 0; }
+
+/* Articles */
+.article-meta { color: var(--texte-doux); font-size: .95rem; margin-top: .5rem; }
+.article-corps > * { max-width: 44rem; }
+.article-corps h2 { font-size: clamp(1.35rem, 3.2vw, 1.7rem); margin-top: 2.2rem; }
+.article-corps ol, .article-corps ul { padding-left: 1.3em; }
+.article-corps li { margin: .45em 0; }
+.encadre { background: var(--fond-doux); border-left: 4px solid var(--canard); border-radius: var(--rayon); padding: 1.2rem 1.4rem; margin: 1.5rem 0; }
+.encadre h2, .encadre h3 { margin-top: 0; font-size: 1.15rem; }
+.encadre ul { margin: 0; }
+.sources { font-size: .92rem; color: var(--texte-doux); border-top: 1px solid var(--filet); margin-top: 2.5rem; padding-top: 1rem; }
+.liste-articles { display: grid; gap: 1.25rem; margin-top: 1rem; max-width: 46rem; }
+.liste-articles .carte h2 { font-size: 1.35rem; margin-bottom: .4rem; }
+.liste-articles .carte h2 a { text-decoration: none; color: var(--marine-fonce); }
+.liste-articles .carte h2 a:hover { text-decoration: underline; }
