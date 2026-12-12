@@ -6,7 +6,7 @@
 # <!--{"fichier":"index.html","titre":"...","description":"...","nav":"accueil","priorite":"1.0"}-->
 
 # Adresse définitive du site. À changer une fois le nom de domaine acheté, puis relancer ce script.
-$Base = "https://ndfycad.github.io/cartesyane-conseil"
+$Base = "https://cartesyane-conseil.github.io"
 
 $ErrorActionPreference = "Stop"
 $racine = Split-Path $PSScriptRoot -Parent
