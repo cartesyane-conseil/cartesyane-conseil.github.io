@@ -21,7 +21,7 @@ $menu = @(
   @("missions", "missions-specifiques.html", "Missions spécifiques"),
   @("formation", "formation-enseignement.html", "Formation"),
   @("references", "references.html", "Références"),
-  @("consultant", "consultant.html", "Le consultant"),
+  @("consultant", "yann-chouillou.html", "Le consultant"),
   @("ensemble", "travailler-ensemble.html", "Travailler ensemble"),
   @("articles", "articles.html", "Articles")
 )
