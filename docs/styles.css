@@ -114,7 +114,8 @@ section { padding: clamp(3rem, 8vw, 5.5rem) 0; }
               linear-gradient(60deg, transparent 66%, var(--marine) 66% 74%, transparent 74%);
 }
 .bandeau-grille { display: grid; gap: 2.5rem; align-items: center; }
-.bandeau h1 { max-width: 15ch; }
+.bandeau h1 { max-width: 18ch; }
+.accroche { font-family: var(--titres); font-size: clamp(1.25rem, 3vw, 1.55rem); color: var(--marine); margin: -.2em 0 .9em; font-weight: 500; }
 .reperes { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 1px; background: var(--filet); border: 1px solid var(--filet); border-radius: var(--rayon); overflow: hidden; }
 .reperes li { margin: 0; background: #fff; padding: 1.1rem 1.2rem; }
 .reperes strong { display: block; font-family: var(--titres); font-size: 2rem; color: var(--marine); line-height: 1.1; }

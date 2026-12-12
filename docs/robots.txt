@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.cartesyane-conseil.fr/sitemap.xml
+Sitemap: https://ndfycad.github.io/cartesyane-conseil/sitemap.xml
